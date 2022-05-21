@@ -16,7 +16,19 @@ El prototipo del diseño se ha creado en Figma. Puede ser visitado utilizando el
 ![Prototipo_Portfolio](https://user-images.githubusercontent.com/94870800/163650888-4ce2106f-66e2-445b-8153-9a072cb45004.png)
 
 ## Tecnologias utilizadas en el Frontend
-En el frontend se utilizó como framework de trabajo Angular, que combina programacion en Typescript (obviamente tambien Javascript), HTML y CSS.
+En el frontend se utilizó como framework de trabajo Angular, que combina programacion en Typescript (por ende Javascript), HTML y CSS.
 Tambien se utilizó Bootstrap para la realizacion del diseño responsivo, para que la SPA fuera accedida tanto desde pc de escritorio o desde celulares u otros dispositivos.
 Se uso la libreria momentjs para la adaptacion de algunos formatos de tiempo dentro del portfolio, ya que typescript utiliza un formato de representacion distinto al utilizado en Latinoamerica.
 
+## Composicion del portfolio
+El frontend se divide en cuatro secciones principales, mas una barra de navegagion y un footer que no aporta mucho a la informacion, pero si al diseño.
+### Menu de navegacion
+Aquí se encuentra el logo de Argentina programa, los links para la navegacion y los medios de contacto para la comunicacion con el responsable del portfolio. Ademas cuando este ultimo se ha autenticado, aqui se muestra un icono que lo informa.
+### Seccion Inicio
+Es un saludo al visitante, se podria considerar un banner que anima al visitante a seguir leyendo el portfolio.
+### Seccion Acerca de
+En esta seccion se brinda informacion sobre el dueño del portfolio y una foto. Ademas se muestran todos los estudio realizados y las habilidades que maneja (lenguajes de programacion, tecnologias, habilidades blandas, etc...)
+### Seccion trabajos 
+En esta seccion se muestran las experiencias laborales previas, asi como tambien colaboraciones en proyectos de terceros.
+### Seccion contacto
+En esta seccion se dispone un formulario para el envio de mensajes al dueño. Cuando el propietario del portfolio esta logueado, en esta seccion es donde se muestran esos mensajes almacenados.
