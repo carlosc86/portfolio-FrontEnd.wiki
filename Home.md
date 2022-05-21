@@ -33,4 +33,4 @@ En esta seccion se brinda informacion sobre el dueño del portfolio y una foto. 
 ### Seccion trabajos 
 En esta seccion se muestran las experiencias laborales previas, asi como tambien colaboraciones en proyectos de terceros.
 ### Seccion contacto
-En esta seccion se dispone un formulario para el envio de mensajes al dueño. Cuando el propietario del portfolio esta logueado, en esta seccion es donde se muestran esos mensajes almacenados.
+En esta seccion se dispone un formulario para el envio de mensajes al dueño por parte de los visitantes. Cuando el propietario del portfolio esta logueado, en esta seccion es donde se muestran esos mensajes almacenados.
