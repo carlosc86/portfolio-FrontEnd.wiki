@@ -4,6 +4,8 @@ Esta es la wiki de la parte de frontend del proyecto integrador de Argentina Pro
 ## Gestion de tiempo y metodologias agiles
 El proyecto se ha gestionado con Projects de github, si bien no es el mejor gestor para metodologias agiles, permite que este integrado al repositorio, lo que ahorra tiempo a la hora de planificar las tareas.
 
+Como fue gestionado el tiempo, tanto para el frontend como para el backend, puede verse en el siguiente enlace https://github.com/users/carlosc86/projects/4
+
 ## Prototipo
 El prototipo del diseño se ha creado en Figma. Puede ser visitado utilizando el siguiente enlace:
 * https://www.figma.com/file/50D0MUHYTfZov4pfg4UX40/Prototipo_Portfolio?node-id=0%3A1
