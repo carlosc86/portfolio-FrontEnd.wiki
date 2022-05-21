@@ -1,7 +1,7 @@
 # Portfolio Personal (Front End)
 Esta es la wiki de la parte de frontend del proyecto integrador de Argentina Programa, para ver la wiki del backend dirigeté al siguiente enlace https://github.com/carlosc86/portfolio-BackEnd/wiki/Pagina-principal .
 
-##Objetivo
+## Objetivo
 El objetivo del proyecto es crear un portfolio personal que muestre información acerca de la educacion recibida, las habilidades que poseo, las experiencias laborales, y los proyectos en los que colabore. Asi como tambien un poco de informacion personal, y como contactarme. Para este ultimo apartado, tambien se ha creado un formulario para que el visitante pueda dejar un comentario, alguna inquietud o simplement un saludo.
 El propietario puede acceder, mediante "login", para editar el portfolio, y tambien para leer los mensajes dejados por los visitantes.
 
