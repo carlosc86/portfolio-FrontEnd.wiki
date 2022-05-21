@@ -22,6 +22,8 @@ En el frontend se utilizó como framework de trabajo Angular, que combina progra
 Tambien se utilizó Bootstrap para la realizacion del diseño responsivo, para que la SPA fuera accedida tanto desde pc de escritorio o desde celulares u otros dispositivos.
 Se uso la libreria momentjs para la adaptacion de algunos formatos de tiempo dentro del portfolio, ya que typescript utiliza un formato de representacion distinto al utilizado en Latinoamerica.
 
+Para el deploy del frontend se ha utilizado la plataforma firebase de google, mas concretamente el hosting de dicha plataforma.
+
 ## Composicion del portfolio
 El frontend se divide en cuatro secciones principales, mas una barra de navegagion y un footer que no aporta mucho a la informacion, pero si al diseño.
 ### Menu de navegacion
