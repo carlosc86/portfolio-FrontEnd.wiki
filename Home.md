@@ -24,8 +24,8 @@ Se uso la librería momentjs para la adaptación de algunos formatos de tiempo d
 
 Para el deploy del frontend se ha utilizado la plataforma firebase de google, mas concretamente el hosting de dicha plataforma.
 
-## Composicion del portfolio
-El frontend se divide en cuatro secciones principales, mas una barra de navegagion y un footer que no aporta mucho a la información, pero si al diseño.
+## Composición del portfolio
+El frontend se divide en cuatro secciones principales, mas una barra de navegación y un footer que no aporta mucho a la información mostrada, pero si al diseño.
 ### Menu de navegación
 Aquí se encuentra el logo de Argentina programa, los links para la navegacion y los medios de contacto para la comunicacion con el responsable del portfolio. Ademas cuando este ultimo se ha autenticado, aqui se muestra un icono que lo informa.
 ### Sección Inicio
