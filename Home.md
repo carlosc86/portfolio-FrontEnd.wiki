@@ -5,6 +5,8 @@ Esta es la wiki de la parte de frontend del proyecto integrador de Argentina Pro
 El objetivo del proyecto es crear un portfolio personal que muestre información acerca de la educacion recibida, las habilidades que poseo, las experiencias laborales, y los proyectos en los que colabore. Asi como tambien un poco de informacion personal, y como contactarme. Para este ultimo apartado, tambien se ha creado un formulario para que el visitante pueda dejar un comentario, alguna inquietud o simplement un saludo.
 El propietario puede acceder, mediante "login", para editar el portfolio, y tambien para leer los mensajes dejados por los visitantes.
 
+La idea es tambien mostrar las capacidades a la hora de programar una SPA, utilizando los conocimientos adquiridos durante el cursado del programa.
+
 ## Gestion de tiempo y metodologias agiles
 El proyecto se ha gestionado con Projects de github, si bien no es el mejor gestor para metodologias agiles, permite que este integrado al repositorio, lo que ahorra tiempo a la hora de planificar las tareas.
 
