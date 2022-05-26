@@ -37,5 +37,4 @@ En esta sección se muestran las experiencias laborales previas, así como tambi
 ### Sección contacto
 En esta sección se dispone un formulario para el envio de mensajes al dueño por parte de los visitantes. Cuando el propietario del portfolio esta logueado, en esta sección es donde se muestran esos mensajes almacenados.
 
-## Enlace
-Se puede visitar el frontend funcionando en el siguiente enlace https://portfolio-carricondo.firebaseapp.com
+
